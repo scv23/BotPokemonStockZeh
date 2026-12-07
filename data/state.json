@@ -6590,7 +6590,7 @@
     "product_title": "[PRE-VENTA] Blister Binder Collection - 30th Celebration INGLÉS"
   },
   "canarypop.es:53958633587035": {
-    "available": false,
+    "available": true,
     "price": "239.95",
     "product_title": "[PRE-VENTA] Súper Premium Collection Scarlet & Violet - Prismatic Evolutions sv8.5 INGLÉS"
   },
@@ -32825,7 +32825,7 @@
     "product_title": "Pokémon - 30 Jahre Ultra-Premium-Kollektion Nacht - DE"
   },
   "cardcosmos.de:54217141387607": {
-    "available": true,
+    "available": false,
     "price": "399.90",
     "product_title": "Pokémon - 30 Jahre Ultra-Premium-Kollektion Tag - DE"
   },
@@ -33675,7 +33675,7 @@
     "product_title": "Magic: The Gathering - Star Trek Bundle - DE"
   },
   "cardcosmos.de:54024179614039": {
-    "available": false,
+    "available": true,
     "price": "429.90",
     "product_title": "Magic: The Gathering - Star Trek Collector Booster Display - EN"
   },
@@ -33965,7 +33965,7 @@
     "product_title": "Pokémon - Glurak Holo #4/102 (Basis Set) – AOG 1 Poor"
   },
   "cardcosmos.de:53983319589207": {
-    "available": true,
+    "available": false,
     "price": "59.90",
     "product_title": "Pokémon Gem Pack Vol. 4 Booster Box CHN + 16 Pocket XXL Binder Mint Bundle"
   },
@@ -33975,7 +33975,7 @@
     "product_title": "cardcosmos 9 Pocket Binder Mint + Pokémon Sleeping Eeveelutions Blind Box Bundle"
   },
   "cardcosmos.de:53980468216151": {
-    "available": true,
+    "available": false,
     "price": "42.90",
     "product_title": "Pokémon Gem Pack Vol. 4 Booster Box CHN + Eeveelutions Sleeping Blind Box Bundle"
   },
@@ -36105,7 +36105,7 @@
     "product_title": "Riftbound: League of Legends TCG - Unleashed Slim Display - CHN"
   },
   "cardcosmos.de:53298355044695": {
-    "available": true,
+    "available": false,
     "price": "29.85",
     "product_title": "Pokémon - Gem Pack Vol. 4 Booster Box - CHN"
   },
@@ -44190,7 +44190,7 @@
     "product_title": "Dragon Shield Japanese Art Sleeves - Classic Black | 60stk"
   },
   "cardcosmos.de:51460336681303": {
-    "available": true,
+    "available": false,
     "price": "49.90",
     "product_title": "Riftbound: League of Legends TCG - Origins Slim Display - CHN"
   },
@@ -53810,7 +53810,7 @@
     "product_title": "Caja Scarlet & Violet EX Special Set - Japones"
   },
   "cardzone.es:48453496144216": {
-    "available": true,
+    "available": false,
     "price": "89.95",
     "product_title": "Caja Mew Jumbo Card Collection - Japones"
   },
@@ -55895,7 +55895,7 @@
     "product_title": "Booster Box Abbys Eye(KR)"
   },
   "elbazartcg.com:55508998291804": {
-    "available": false,
+    "available": true,
     "price": "69.99",
     "product_title": "Radiant Energy 4.0 Gift Box (CH)"
   },
@@ -56196,7 +56196,7 @@
   },
   "elbazartcg.com:54151947092316": {
     "available": true,
-    "price": "19.99",
+    "price": "14.99",
     "product_title": "Trainer Collection Gift Box (CH)"
   },
   "elbazartcg.com:57357186826588": {
@@ -64110,7 +64110,7 @@
     "product_title": "World's Monarch Series 2"
   },
   "pokemillon.com:54554631012675": {
-    "available": true,
+    "available": false,
     "price": "119.90",
     "product_title": "World's Monarch Series 2"
   },
@@ -84820,7 +84820,7 @@
     "product_title": "POKEMON BOX CSV5C DARK CRYSTAL BLAZE - CHINO-S"
   },
   "sunnystore.es:56083696550274": {
-    "available": true,
+    "available": false,
     "price": "144.90",
     "product_title": "CAJA POKEMON MEGA INFERNO X M2 (JAPONÉS)"
   },
@@ -98050,7 +98050,7 @@
     "product_title": "Riftbound: League of Legends Vendetta"
   },
   "kamehousecards.com:54217383182674": {
-    "available": false,
+    "available": true,
     "price": "13.95",
     "product_title": "Champions Deck Zed vs Shen Showdown Riftbound: League of Legends TCG"
   },
@@ -99345,13 +99345,13 @@
     "product_title": "Pokémon Blister 3 sobres Obsidian Flames - Inglés"
   },
   "kamehousecards.com:51876003053906": {
-    "available": false,
-    "price": "126.95",
+    "available": true,
+    "price": "129.95",
     "product_title": "Alakazam EX Collection Pokémon 151"
   },
   "kamehousecards.com:51876003086674": {
     "available": false,
-    "price": "124.95",
+    "price": "129.95",
     "product_title": "Alakazam EX Collection Pokémon 151"
   },
   "kamehousecards.com:51875942564178": {
@@ -100165,7 +100165,7 @@
     "product_title": "Mini Latas Pokémon 151"
   },
   "kamehousecards.com:51875998269778": {
-    "available": false,
+    "available": true,
     "price": "139.95",
     "product_title": "Binder Collection Pokémon 151"
   },
@@ -153145,7 +153145,7 @@
     "product_title": "MTG Secrets of Strixhaven – Commander (Mazos sueltos y/o Pack 5) - Español"
   },
   "sarumangames.es:56177795760507": {
-    "available": true,
+    "available": false,
     "price": "35.00",
     "product_title": "MTG Secrets of Strixhaven – Commander (Mazos sueltos y/o Pack 5) - Español"
   },
@@ -153180,7 +153180,7 @@
     "product_title": "MTG Secrets of Strixhaven – Commander (Mazos sueltos y/o Pack 5) - Inglés"
   },
   "sarumangames.es:56177794449787": {
-    "available": true,
+    "available": false,
     "price": "35.00",
     "product_title": "MTG Secrets of Strixhaven – Commander (Mazos sueltos y/o Pack 5) - Inglés"
   },
@@ -194985,7 +194985,7 @@
     "product_title": "Mochila Escolar Junior Adaptable Rainbow High 'Paradise'"
   },
   "toyplanet.com:52351004770627": {
-    "available": true,
+    "available": false,
     "price": "64.99",
     "product_title": "LEGO City 60316 Comisaría de Policía"
   },
@@ -322250,7 +322250,7 @@
     "product_title": "Torneo Presentacion Cyberpunk Sab"
   },
   "elbazartcg.com:58556213559644": {
-    "available": false,
+    "available": true,
     "price": "14.99",
     "product_title": "PARTY GEM PACK 7"
   },
@@ -357046,7 +357046,7 @@
   },
   "elbazartcg.com:59340800328028": {
     "available": true,
-    "price": "18.99",
+    "price": "15.49",
     "product_title": "30TH Coin Set (CH)"
   },
   "iberiancollect.com:53409595425035": {
@@ -365905,7 +365905,7 @@
     "product_title": "Booster Bundle - 30th Celebración ESPAÑOL"
   },
   "elbazartcg.com:59421190324572": {
-    "available": false,
+    "available": true,
     "price": "16.99",
     "product_title": "Blister 2 Sobres Gengar(ESP)"
   },
@@ -375070,7 +375070,7 @@
     "product_title": "Pokémon - Aura Seeker M7 Booster - JPN"
   },
   "cardcosmos.de:55603055100247": {
-    "available": true,
+    "available": false,
     "price": "74.90",
     "product_title": "Pokémon - Aura Seeker M7 Booster Display - JPN"
   },
@@ -385310,7 +385310,7 @@
     "product_title": "[EVENTO] Realidad Fracturada - Store Championship"
   },
   "pokemillon.com:54968349393219": {
-    "available": true,
+    "available": false,
     "price": "89.91",
     "product_title": "Caja 30 Sobres Aura Seeker m7"
   },
@@ -386561,7 +386561,7 @@
   },
   "elbazartcg.com:59407870198108": {
     "available": true,
-    "price": "279.99",
+    "price": "249.99",
     "product_title": "Charizard Figure Collector Box(CH)"
   },
   "labovedafriki.es:58037050573140": {
@@ -418410,7 +418410,7 @@
     "product_title": "2026-27 Topps Juventus &#8211; Collector Tin"
   },
   "supercollectors.es:79009": {
-    "available": true,
+    "available": false,
     "price": 28.0,
     "product_title": "2026-27 Topps FC Barcelona &#8211; Collector Tin"
   },
@@ -424270,7 +424270,7 @@
     "product_title": "Blister 3-Pack Dominio Delta"
   },
   "darizard9.com:57870825324870": {
-    "available": true,
+    "available": false,
     "price": "42.99",
     "product_title": "Booster Bundle Delta Reign"
   },
@@ -433135,7 +433135,7 @@
     "product_title": "Caja de Entrenador de Elite Pokémon White Flare - Black Bolt y Llama Blanca - Fulgor Negro"
   },
   "kamehousecards.com:51872548323666": {
-    "available": true,
+    "available": false,
     "price": "249.00",
     "product_title": "Elite Trainer Box Pokémon Origen Perdido - Español"
   },
@@ -434695,7 +434695,7 @@
     "product_title": "Booster Display Into the Inkdark Inglés | Disney Lorcana"
   },
   "miceliongames.com:41654": {
-    "available": true,
+    "available": false,
     "price": 107.9,
     "product_title": "Secret Lair Bundle Nauctis: The Sunken Realm Inglés"
   },
@@ -436755,7 +436755,7 @@
     "product_title": "ETB Caja de Entrenador Elite Delta Reign - Inglés"
   },
   "cardzone.es:59303815119192": {
-    "available": true,
+    "available": false,
     "price": "49.95",
     "product_title": "Booster Bundle Delta Reign - Ingles"
   },
@@ -440023,5 +440023,120 @@
     "available": true,
     "price": 9.0,
     "product_title": "Inscripción Commander Precons Diciembre"
+  },
+  "elbazartcg.com:60188669772124": {
+    "available": true,
+    "price": "89.99",
+    "product_title": "Booster Box Vmax Climax(CH)"
+  },
+  "elbazartcg.com:60188669804892": {
+    "available": true,
+    "price": "9.49",
+    "product_title": "Booster Box Vmax Climax(CH)"
+  },
+  "elbazartcg.com:60188776956252": {
+    "available": true,
+    "price": "79.99",
+    "product_title": "Booster Box Jujutsu Kaisen UA (JP)"
+  },
+  "elbazartcg.com:60188776989020": {
+    "available": true,
+    "price": "5.49",
+    "product_title": "Booster Box Jujutsu Kaisen UA (JP)"
+  },
+  "elbazartcg.com:60188794978652": {
+    "available": true,
+    "price": "59.99",
+    "product_title": "Booster Box Jumbo Riftbound - Radiance(CH)"
+  },
+  "elbazartcg.com:60188795011420": {
+    "available": true,
+    "price": "5.49",
+    "product_title": "Booster Box Jumbo Riftbound - Radiance(CH)"
+  },
+  "elbazartcg.com:60188764438876": {
+    "available": true,
+    "price": "69.99",
+    "product_title": "Booster Box Inuyasha UA (JP)"
+  },
+  "elbazartcg.com:60188764471644": {
+    "available": true,
+    "price": "4.99",
+    "product_title": "Booster Box Inuyasha UA (JP)"
+  },
+  "elbazartcg.com:60188778299740": {
+    "available": true,
+    "price": "69.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.3  UA (JP)"
+  },
+  "elbazartcg.com:60188778332508": {
+    "available": true,
+    "price": "4.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.3  UA (JP)"
+  },
+  "elbazartcg.com:60188764963164": {
+    "available": true,
+    "price": "69.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.2  UA (JP)"
+  },
+  "elbazartcg.com:60188764995932": {
+    "available": true,
+    "price": "4.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.2  UA (JP)"
+  },
+  "elbazartcg.com:60188782657884": {
+    "available": true,
+    "price": "69.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.1  UA (JP)"
+  },
+  "elbazartcg.com:60188782690652": {
+    "available": true,
+    "price": "4.99",
+    "product_title": "Booster Box Bleach Thousand-Year Blood War vol.1  UA (JP)"
+  },
+  "elbazartcg.com:60188773351772": {
+    "available": true,
+    "price": "69.99",
+    "product_title": "Booster Box Attack on Titan vol.2 UA (JP)"
+  },
+  "elbazartcg.com:60188773384540": {
+    "available": true,
+    "price": "4.99",
+    "product_title": "Booster Box Attack on Titan vol.2 UA (JP)"
+  },
+  "elbazartcg.com:60188776431964": {
+    "available": true,
+    "price": "79.99",
+    "product_title": "Booster Box Blue Lock UA (JP)"
+  },
+  "elbazartcg.com:60188776464732": {
+    "available": true,
+    "price": "5.49",
+    "product_title": "Booster Box Blue Lock UA (JP)"
+  },
+  "pokemillon.com:55129851560259": {
+    "available": true,
+    "price": "12.99",
+    "product_title": "Ultra Pro Card Grading Submission Combo Pack 50ct"
+  },
+  "pokemillon.com:55129851494723": {
+    "available": true,
+    "price": "16.99",
+    "product_title": "Ultra Pro Official PSA Grading Submission Kit"
+  },
+  "pokemillon.com:55129851429187": {
+    "available": true,
+    "price": "2.99",
+    "product_title": "Ultra Pro 100 Fundas Perfect Fit Carga Lateral"
+  },
+  "pokemillon.com:55129829933379": {
+    "available": true,
+    "price": "8.90",
+    "product_title": "Yugioh! Seto Kaiba Structure Deck"
+  },
+  "pokebank.es:61330": {
+    "available": true,
+    "price": 98.99,
+    "product_title": "<p style=\"color: red\"><u>Precio PRO: 48,99€</u></p>Booster Box &#8211; Terastral Festival &#8211; CHINO"
   }
 }
