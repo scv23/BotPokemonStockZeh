@@ -1205,7 +1205,7 @@
     "product_title": "Blister con 3 sobres + Promo Sneasel - Megaevolución Fuegos Fantasmales - Castellano"
   },
   "alfriki.com:52497292132691": {
-    "available": true,
+    "available": false,
     "price": "18.99",
     "product_title": "Blister con 3 sobres + Promo Weavile - Megaevolución Fuegos Fantasmales - Castellano"
   },
@@ -4035,7 +4035,7 @@
     "product_title": "Funko POP! Sonic the Hedgehog 2 - 01"
   },
   "alfriki.com:49982768316755": {
-    "available": true,
+    "available": false,
     "price": "64.99",
     "product_title": "Build & Battle Stadium  Espada y Escudo 12.5 Español. Pokemon TCG"
   },
@@ -6890,7 +6890,7 @@
     "product_title": "LEGO® Super Mario™: Mario Kart™: Mario y Kart estándar 72037"
   },
   "canarypop.es:53026304819547": {
-    "available": true,
+    "available": false,
     "price": "129.99",
     "product_title": "LEGO® ONE PIECE Barco Pirata Going Merry Juguete 75639"
   },
@@ -12980,7 +12980,7 @@
     "product_title": "Blister Special Collection Charizard ESPAÑOL"
   },
   "canarypop.es:50102338945371": {
-    "available": true,
+    "available": false,
     "price": "46.95",
     "product_title": "Lillie Premium Tournament Collection Q2 ESPAÑOL"
   },
@@ -33620,12 +33620,12 @@
     "product_title": "Magic: The Gathering - Star Trek Commander Deck Federation Fleet - EN"
   },
   "cardcosmos.de:54024332509527": {
-    "available": false,
+    "available": true,
     "price": "34.90",
     "product_title": "Magic: The Gathering - Star Trek Enterprise-Q Scene Box - EN"
   },
   "cardcosmos.de:54024325136727": {
-    "available": false,
+    "available": true,
     "price": "34.90",
     "product_title": "Magic: The Gathering - Star Trek Divergent Timeline Scene Box - EN"
   },
@@ -35941,7 +35941,7 @@
   },
   "cardcosmos.de:53352189264215": {
     "available": true,
-    "price": "79.90",
+    "price": "69.90",
     "product_title": "Pokémon - Storm Emeralda 30er Display - JPN"
   },
   "cardcosmos.de:53352086176087": {
@@ -40575,7 +40575,7 @@
     "product_title": "Magic: The Gathering - Avatar: Der Herr der Elemente Jumpstart Booster Display - DE"
   },
   "cardcosmos.de:51531560091991": {
-    "available": true,
+    "available": false,
     "price": "29.90",
     "product_title": "Magic: The Gathering - Avatar: The Last Airbender Beginner Box - EN"
   },
@@ -45895,7 +45895,7 @@
     "product_title": "Star Wars: Unlimited - Umschalten auf Lichtgeschwindigkeit Booster Display - DE"
   },
   "cardcosmos.de:49854966989143": {
-    "available": true,
+    "available": false,
     "price": "69.90",
     "product_title": "Star Wars: Unlimited - Jump to Lightspeed - Booster Display - EN"
   },
@@ -49280,7 +49280,7 @@
     "product_title": "Caja de 36 Sobres de Chaos Rising - Ingles"
   },
   "cardzone.es:57316717363544": {
-    "available": false,
+    "available": true,
     "price": "54.95",
     "product_title": "Booster Bundle Chaos Rising - Ingles"
   },
@@ -55055,7 +55055,7 @@
     "product_title": "100 Fundas Estándar - Ultra Pro"
   },
   "cardzone.es:47529578529112": {
-    "available": false,
+    "available": true,
     "price": "1.75",
     "product_title": "Caja de Mazo Deck Case +80 Cartas - Ultra Pro"
   },
@@ -55085,7 +55085,7 @@
     "product_title": "Caja de Mazo Deck Case +80 Cartas - Ultra Pro"
   },
   "cardzone.es:54940142862680": {
-    "available": false,
+    "available": true,
     "price": "1.75",
     "product_title": "Caja de Mazo Deck Case +80 Cartas - Ultra Pro"
   },
@@ -60850,7 +60850,7 @@
     "product_title": "One Piece | Caja 24 Sobres OP18 The Dominance of God"
   },
   "pokemillon.com:54787394634051": {
-    "available": true,
+    "available": false,
     "price": "89.90",
     "product_title": "One Piece | Caja 24 Sobres OP18 The Dominance of God"
   },
@@ -61160,7 +61160,7 @@
     "product_title": "Sobre de UniVersus CCG: Guilty Gear - Strive"
   },
   "pokemillon.com:54771082854723": {
-    "available": true,
+    "available": false,
     "price": "19.90",
     "product_title": "Deck Crafter's Collection 2026"
   },
@@ -63435,7 +63435,7 @@
     "product_title": "Caja Figura Mew Celebraciones 30 Aniversario | Celebrations 30th Figure"
   },
   "pokemillon.com:54597632328003": {
-    "available": true,
+    "available": false,
     "price": "79.90",
     "product_title": "Caja Figura Mewtwo Celebraciones 30 Aniversario | Celebrations 30th Figure"
   },
@@ -70395,8 +70395,8 @@
     "product_title": "One Piece | Caja 24 Sobres OP08 Two Legends"
   },
   "pokemillon.com:54783395496259": {
-    "available": true,
-    "price": "369.90",
+    "available": false,
+    "price": "289.90",
     "product_title": "Pokémon | Special Deck Set Charizard Blastoise Venusaur ex 2023"
   },
   "pokemillon.com:54783395529027": {
@@ -79250,14 +79250,14 @@
     "product_title": "Detective Conan TCG | Bosster Box 18 Sobres: Intersecting Blade (YAIBA Collaboration)"
   },
   "pokemillon.com:53566035853635": {
-    "available": false,
-    "price": "69.90",
-    "product_title": "Sobre McDonalds Pikachu Asegurado 2025"
+    "available": true,
+    "price": "49.90",
+    "product_title": "Sobre McDonalds Pikachu Asegurado 2025 M25"
   },
   "pokemillon.com:53566035886403": {
     "available": true,
-    "price": "69.90",
-    "product_title": "Sobre McDonalds Pikachu Asegurado 2025"
+    "price": "33.90",
+    "product_title": "Sobre McDonalds Pikachu Asegurado 2025 M25"
   },
   "pokemillon.com:53559655760195": {
     "available": true,
@@ -81495,7 +81495,7 @@
     "product_title": "BOOSTER NARUTO SHINOBI SHIREN - MYTHOS CARD GAME 1ST EDITION"
   },
   "sunnystore.es:56889359499650": {
-    "available": false,
+    "available": true,
     "price": "30.90",
     "product_title": "POKEMON DREAM DRAWING V.3 EEVEE FAMILY FIGURE SET (CHINO)"
   },
@@ -84600,7 +84600,7 @@
     "product_title": "POKEMON TCG MINI LATA 151 (INGLÉS)"
   },
   "sunnystore.es:55766846964098": {
-    "available": false,
+    "available": true,
     "price": "159.90",
     "product_title": "POKEMON CENTER SPECIAL BOX HIROSHIMA (JAPONÉS)"
   },
@@ -88480,7 +88480,7 @@
     "product_title": "NECA - GREMLINS 2 BAT GREMLIN DELUXE ACTION FIGURE"
   },
   "sunnystore.es:49069050331433": {
-    "available": true,
+    "available": false,
     "price": "74.99",
     "product_title": "FIGURA ONE PIECE SHANKS & MONKEY D. LUFFY CHILDHOOD S.H. FIGUARTS BANDAI SPIRITS TAMASHII NATIONS"
   },
@@ -97906,7 +97906,7 @@
   },
   "kamehousecards.com:54500376215890": {
     "available": true,
-    "price": "279.95",
+    "price": "274.95",
     "product_title": "The World’s Strongest Warriors OP17 - One Piece Card Game"
   },
   "kamehousecards.com:54574933573970": {
@@ -97925,18 +97925,18 @@
     "product_title": "Latas Pokémon Megapotencia"
   },
   "kamehousecards.com:54574933672274": {
-    "available": false,
-    "price": "29.95",
+    "available": true,
+    "price": "34.95",
     "product_title": "Latas Pokémon Megapotencia"
   },
   "kamehousecards.com:54574933705042": {
-    "available": false,
-    "price": "29.95",
+    "available": true,
+    "price": "34.95",
     "product_title": "Latas Pokémon Megapotencia"
   },
   "kamehousecards.com:54574933737810": {
-    "available": false,
-    "price": "29.95",
+    "available": true,
+    "price": "34.95",
     "product_title": "Latas Pokémon Megapotencia"
   },
   "kamehousecards.com:53009013834066": {
@@ -98535,7 +98535,7 @@
     "product_title": "Mega Zygarde ex Premium Collection"
   },
   "kamehousecards.com:53382926205266": {
-    "available": false,
+    "available": true,
     "price": "52.95",
     "product_title": "Mega Zygarde ex Premium Collection"
   },
@@ -107955,7 +107955,7 @@
     "product_title": "Dragon Shield - Fortress 3-Card Drawers Vertical"
   },
   "laescotillajuegos.com:57845602746703": {
-    "available": true,
+    "available": false,
     "price": "41.49",
     "product_title": "Dragon Shield - Fortress 3-Card Drawers Vertical"
   },
@@ -138905,7 +138905,7 @@
     "product_title": "Baraja Pokémon Old Maid (Babanuki) Roja - Japonés"
   },
   "metamorphcenter.com:54356566016342": {
-    "available": true,
+    "available": false,
     "price": "105.95",
     "product_title": "Union Arena Inuyasha UA50BT - Japonés"
   },
@@ -140220,7 +140220,7 @@
     "product_title": "Sobre Nihil Zero - Japonés"
   },
   "metamorphcenter.com:52365184827734": {
-    "available": false,
+    "available": true,
     "price": "11.50",
     "product_title": "Sobre Mega Dream ex - Japonés"
   },
@@ -184030,7 +184030,7 @@
     "product_title": "Topmodel Brillos De Labios Velo Fleur"
   },
   "toyplanet.com:52349654991171": {
-    "available": true,
+    "available": false,
     "price": "16.95",
     "product_title": "Topmodel Set De Cartas Love Kitty And Do"
   },
@@ -187012,7 +187012,7 @@
   "toyplanet.com:52349977657667": {
     "available": true,
     "price": "9.99",
-    "product_title": "Muñecas Antonio Juan Zapato Diferentes Modelos"
+    "product_title": "Zapatos surtidos"
   },
   "toyplanet.com:52349969236291": {
     "available": true,
@@ -209335,8 +209335,8 @@
     "product_title": "Dune Surfer - Vendetta (Common) [VEN-004]"
   },
   "universetcg.com:54508647383381": {
-    "available": true,
-    "price": "192.00",
+    "available": false,
+    "price": "288.00",
     "product_title": "Spiritforged Booster Box - Spiritforged"
   },
   "universetcg.com:54505228927317": {
@@ -293210,7 +293210,7 @@
     "product_title": "Inscripción PRESENTACIÓN LORWYN D-17"
   },
   "miceliongames.com:28872": {
-    "available": true,
+    "available": false,
     "price": 139.95,
     "product_title": "Riftbound: Unleashed display caja booster oficial"
   },
@@ -321311,7 +321311,7 @@
   },
   "cardcosmos.de:54984364851543": {
     "available": true,
-    "price": "89.90",
+    "price": "79.90",
     "product_title": "Pokémon - 30th Anniversary Celebration Booster Display - CHN"
   },
   "labovedafriki.es:57101322879316": {
@@ -322781,7 +322781,7 @@
   },
   "kamehousecards.com:54728720810322": {
     "available": true,
-    "price": "123.95",
+    "price": "122.95",
     "product_title": "Play Booster Box The Hobbit | Magic: The Gathering"
   },
   "pokemillon.com:54814220452163": {
@@ -324475,7 +324475,7 @@
     "product_title": "Pokémon - 30th Anniversary Dream Figure Box Pikachu - CHN"
   },
   "cardcosmos.de:55046649479511": {
-    "available": false,
+    "available": true,
     "price": "139.90",
     "product_title": "Pokémon - 30th Celebration Premium Deck Set Espeon & Umbreon - JPN"
   },
@@ -355871,7 +355871,7 @@
   },
   "cardzone.es:58593734656344": {
     "available": true,
-    "price": "159.95",
+    "price": "169.95",
     "product_title": "Caja Celebración 30 Aniversario M6a - Japones"
   },
   "cardzone.es:58597514543448": {
@@ -356391,7 +356391,7 @@
   },
   "kamehousecards.com:54909509468498": {
     "available": true,
-    "price": "109.95",
+    "price": "108.95",
     "product_title": "Play Booster Box Reality Fracture | Magic: The Gathering"
   },
   "solohits.es:59652588503385": {
@@ -356961,7 +356961,7 @@
   },
   "kamehousecards.com:54728720351570": {
     "available": true,
-    "price": "99.95",
+    "price": "98.95",
     "product_title": "Draft Night The Hobbit | Magic: The Gathering"
   },
   "laescotillajuegos.com:58985029599567": {
@@ -365721,7 +365721,7 @@
   },
   "toyplanet.com:53611214799171": {
     "available": false,
-    "price": "37.99",
+    "price": "34.99",
     "product_title": "Fill the Fridge Mini Brands Playset – Nevera retro con cápsula sorpresa y accesorios (8+)"
   },
   "toyplanet.com:54541666943299": {
@@ -365980,7 +365980,7 @@
     "product_title": "Build & Battle Box Chaos Rising - Inglés"
   },
   "metamorphcenter.com:55668395868502": {
-    "available": true,
+    "available": false,
     "price": "99.95",
     "product_title": "Gift Bundle The Hobbit - Inglés"
   },
@@ -366060,7 +366060,7 @@
     "product_title": "CAJA MONSTRUOS MAGNIFICOS 1ª EDICIÓN YU-GI-OH! (ESPAÑOL)"
   },
   "sunnystore.es:56971060281730": {
-    "available": true,
+    "available": false,
     "price": "1.50",
     "product_title": "ULTRA PRO - MINI SNAP FOR STANDARD CARDS - ULTRACLEAR UV PROTECTION"
   },
@@ -368305,7 +368305,7 @@
     "product_title": "LEGO Fortnite - Durrr Burger Restaurant - 77076"
   },
   "alfriki.com:55346619515219": {
-    "available": true,
+    "available": false,
     "price": "39.99",
     "product_title": "LEGO Minecraft - The Creeper - 21276"
   },
@@ -371800,7 +371800,7 @@
     "product_title": "Ultra PRO Toploader regular 100 unidades + 100 fundas económicas"
   },
   "supercollectors.es:75607": {
-    "available": false,
+    "available": true,
     "price": 28.0,
     "product_title": "2026-27 Topps PSG &#8211; Collector Tin"
   },
@@ -385452,7 +385452,7 @@
   "canarypop.es:54526638063963": {
     "available": false,
     "price": "269.95",
-    "product_title": "[PRE-VENTA] Pokémon TCG Journey Together Enhanced Booster Box (Inglés)"
+    "product_title": "Pokémon TCG Journey Together Enhanced Booster Box (Inglés)"
   },
   "elitestoretcg.com:54418842911048": {
     "available": true,
@@ -385540,12 +385540,12 @@
     "product_title": "CIUDADELAS: DUEL"
   },
   "bimbacards.com:63247:63248": {
-    "available": true,
+    "available": false,
     "price": 49.9,
     "product_title": "30 Aniversario Battle Deck Umbreon ex"
   },
   "bimbacards.com:63247:63249": {
-    "available": true,
+    "available": false,
     "price": 49.9,
     "product_title": "30 Aniversario Battle Deck Umbreon ex"
   },
@@ -393025,37 +393025,37 @@
     "product_title": "Inscripción POKÉMON Cup Noviembre"
   },
   "universetcg.com:55602584846677": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602586452309": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602586485077": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602586517845": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602586550613": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602586583381": {
-    "available": true,
+    "available": false,
     "price": "17.90",
     "product_title": "Riftbound TCG: Legacy Champion Sleeves"
   },
   "universetcg.com:55602576818517": {
-    "available": true,
+    "available": false,
     "price": "44.90",
     "product_title": "Riftbound TCG: Legacy Zippered Collector's Binder"
   },
@@ -393080,7 +393080,7 @@
     "product_title": "Riftbound TCG: Legacy Champion Deck Display (4 Decks)"
   },
   "universetcg.com:55602490605909": {
-    "available": true,
+    "available": false,
     "price": "800.00",
     "product_title": "Magic: The Gathering – Warhammer 40,000 Commander Deck"
   },
@@ -419215,7 +419215,7 @@
     "product_title": "Collection box - First Partner II [ESP]"
   },
   "canarypop.es:55075197616475": {
-    "available": true,
+    "available": false,
     "price": "1500.00",
     "product_title": "[PRE-VENTA] CASE x10 Elite Trainer Box - Prismatic Evolutions SV8.5 INGLÉS"
   },
@@ -419350,22 +419350,22 @@
     "product_title": "Riftbound TCG: The Reckoning Booster Pack"
   },
   "universetcg.com:55745092813141": {
-    "available": false,
+    "available": true,
     "price": "720.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Case (6 Booster Displays)"
   },
   "universetcg.com:55745092845909": {
-    "available": false,
+    "available": true,
     "price": "720.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Case (6 Booster Displays)"
   },
   "universetcg.com:55744849281365": {
-    "available": false,
+    "available": true,
     "price": "125.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Display"
   },
   "universetcg.com:55744849314133": {
-    "available": false,
+    "available": true,
     "price": "125.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Display"
   },
@@ -420110,22 +420110,22 @@
     "product_title": "Yu-Gi-Oh! | Sobre Duelist Nexus"
   },
   "universetcg.com:55777805435221": {
-    "available": true,
+    "available": false,
     "price": "250.00",
     "product_title": "Magic: The Gathering – Warhammer 40,000 Commander Deck"
   },
   "universetcg.com:55777805467989": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Warhammer 40,000 Commander Deck"
   },
   "universetcg.com:55777805500757": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Warhammer 40,000 Commander Deck"
   },
   "universetcg.com:55777805533525": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Warhammer 40,000 Commander Deck"
   },
@@ -424045,14 +424045,14 @@
     "product_title": "Azul Board Game (Spanish Edition)"
   },
   "latiendadelascartas.es:59509256683784": {
-    "available": false,
-    "price": "108.84",
-    "product_title": "Caja Pokémon Hadou Seeker M7 - Japonés"
+    "available": true,
+    "price": "84.65",
+    "product_title": "Caja Pokémon Aura Seeker M7 - Japonés"
   },
   "latiendadelascartas.es:59509135540488": {
-    "available": false,
-    "price": "89.95",
-    "product_title": "Caja Pokémon Hadou Seeker M7 - Japonés"
+    "available": true,
+    "price": "69.95",
+    "product_title": "Caja Pokémon Aura Seeker M7 - Japonés"
   },
   "toyplanet.com:55047558496579": {
     "available": true,
@@ -424105,22 +424105,22 @@
     "product_title": "Wartortle (BS 42) Base Set"
   },
   "universetcg.com:55800830722389": {
-    "available": false,
+    "available": true,
     "price": "864.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Case (6 Booster Displays)"
   },
   "universetcg.com:55800830755157": {
-    "available": false,
+    "available": true,
     "price": "864.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Case (6 Booster Displays)"
   },
   "universetcg.com:55800827347285": {
-    "available": false,
+    "available": true,
     "price": "144.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Display"
   },
   "universetcg.com:55800827380053": {
-    "available": false,
+    "available": true,
     "price": "144.00",
     "product_title": "Riftbound TCG: The Reckoning Booster Display"
   },
@@ -424430,7 +424430,7 @@
     "product_title": "Gastrodon East Sea Lv.43 (SW 8) Secret Wonders"
   },
   "pokemillon.com:55048583184707": {
-    "available": true,
+    "available": false,
     "price": "79.90",
     "product_title": "Vaporeon (JU 12) Jungle"
   },
@@ -424505,92 +424505,92 @@
     "product_title": "One Piece Card Game [PEB-01] Premium Extra Booster Case (12 Boxes)"
   },
   "universetcg.com:55801919865173": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801919897941": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801919930709": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801919963477": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801919996245": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801920029013": {
-    "available": true,
+    "available": false,
     "price": "34.90",
     "product_title": "Riftbound TCG: Legacy Sanctum Box"
   },
   "universetcg.com:55801919439189": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919471957": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919504725": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919537493": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919570261": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919603029": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919635797": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919668565": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919701333": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919734101": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919766869": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
   "universetcg.com:55801919799637": {
-    "available": true,
+    "available": false,
     "price": "25.00",
     "product_title": "Riftbound TCG: Legacy Playmat"
   },
@@ -424740,7 +424740,7 @@
     "product_title": "Riftbound TCG: The Reckoning Champion Deck (Shyvana, Vayne)"
   },
   "universetcg.com:55807038423381": {
-    "available": true,
+    "available": false,
     "price": "100.00",
     "product_title": "Riftbound TCG: Legacy Champion Deck (Tryndamere, Ashe, Lux, Garen)"
   },
@@ -425315,7 +425315,7 @@
     "product_title": "Caja de 36 Sobres Dominio Delta (ESP)"
   },
   "elbazartcg.com:59938680209756": {
-    "available": true,
+    "available": false,
     "price": "44.99",
     "product_title": "Booster Bundle Delta Reign(ENG)"
   },
@@ -425397,12 +425397,12 @@
   "laescotillajuegos.com:59536635658575": {
     "available": true,
     "price": "39.60",
-    "product_title": "[PREPEDIDO] Starcraft: Firebat - Terran - Expansion Set"
+    "product_title": "Starcraft: Firebat - Terran - Expansion Set"
   },
   "laescotillajuegos.com:59536544301391": {
     "available": false,
     "price": "179.10",
-    "product_title": "[PREPEDIDO] StarCraft: Two Player Starter Set - Purification"
+    "product_title": "StarCraft: Two Player Starter Set - Purification"
   },
   "metamorphcenter.com:56640892174678": {
     "available": true,
@@ -426295,97 +426295,97 @@
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640271701": {
-    "available": true,
+    "available": false,
     "price": "40.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640304469": {
-    "available": true,
+    "available": false,
     "price": "40.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640337237": {
-    "available": true,
+    "available": false,
     "price": "40.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640370005": {
-    "available": true,
+    "available": false,
     "price": "40.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640402773": {
-    "available": true,
+    "available": false,
     "price": "560.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640435541": {
-    "available": true,
+    "available": false,
     "price": "560.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640468309": {
-    "available": true,
+    "available": false,
     "price": "560.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640501077": {
-    "available": true,
+    "available": false,
     "price": "560.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814640533845": {
-    "available": true,
+    "available": false,
     "price": "560.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Prerelease Pack"
   },
   "universetcg.com:55814587482453": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587515221": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587547989": {
-    "available": true,
+    "available": false,
     "price": "200.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587580757": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587613525": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587646293": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587679061": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587711829": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587744597": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
   "universetcg.com:55814587777365": {
-    "available": true,
+    "available": false,
     "price": "50.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Commander Deck Display (4 Decks)"
   },
@@ -426470,27 +426470,27 @@
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Secret Lair Gift and Special Bundle"
   },
   "universetcg.com:55814573031765": {
-    "available": true,
+    "available": false,
     "price": "340.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Premium Collector Commander Display (4 Decks)"
   },
   "universetcg.com:55814570639701": {
-    "available": true,
+    "available": false,
     "price": "100.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Draft Night"
   },
   "universetcg.com:55814569820501": {
-    "available": true,
+    "available": false,
     "price": "55.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Bundle"
   },
   "universetcg.com:55814569853269": {
-    "available": true,
+    "available": false,
     "price": "55.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Bundle"
   },
   "universetcg.com:55814639485269": {
-    "available": true,
+    "available": false,
     "price": "55.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Bundle"
   },
@@ -426500,37 +426500,37 @@
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Collector Booster Display (12 Packs)"
   },
   "universetcg.com:55814566609237": {
-    "available": true,
+    "available": false,
     "price": "420.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Collector Booster Display (12 Packs)"
   },
   "universetcg.com:55814639223125": {
-    "available": true,
+    "available": false,
     "price": "420.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Collector Booster Display (12 Packs)"
   },
   "universetcg.com:55814565593429": {
-    "available": true,
+    "available": false,
     "price": "150.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Booster Display (30 Packs)"
   },
   "universetcg.com:55814565626197": {
-    "available": true,
+    "available": false,
     "price": "150.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Booster Display (30 Packs)"
   },
   "universetcg.com:55814565658965": {
-    "available": true,
+    "available": false,
     "price": "150.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Booster Display (30 Packs)"
   },
   "universetcg.com:55814639092053": {
-    "available": true,
+    "available": false,
     "price": "150.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Booster Display (30 Packs)"
   },
   "universetcg.com:55814639124821": {
-    "available": true,
+    "available": false,
     "price": "150.00",
     "product_title": "Magic: The Gathering – Nauctis: The Sunken Realm Booster Display (30 Packs)"
   },
@@ -427045,7 +427045,7 @@
     "product_title": "Sobre 30th Anniversary Celebration M6a - Coreano"
   },
   "metamorphcenter.com:56658991776086": {
-    "available": false,
+    "available": true,
     "price": "7.50",
     "product_title": "Sobre OP13 Carrying On His Will - Japonés"
   },
@@ -431621,7 +431621,7 @@
   },
   "kamehousecards.com:54728728346962": {
     "available": true,
-    "price": "91.95",
+    "price": "90.95",
     "product_title": "Gift Bundle Marvel Super Heroes | Magic: The Gathering"
   },
   "laescotillajuegos.com:59565975503183": {
@@ -431750,7 +431750,7 @@
     "product_title": "BLISTER POKEMON 3 SOBRES DOMINIO DELTA (ESPAÑOL)"
   },
   "sunnystore.es:57045836366210": {
-    "available": true,
+    "available": false,
     "price": "199.90",
     "product_title": "CAJA POKEMON 36 SOBRES DOMINIO DELTA (ESPAÑOL)"
   },
@@ -434037,12 +434037,12 @@
   "pokemillon.com:55089720918339": {
     "available": true,
     "price": "67.90",
-    "product_title": "Topps | Mega Box NBA Stadium Club Temp 2025/26"
+    "product_title": "Topps Mega Box NBA Stadium Club Temp 2025/26"
   },
   "pokemillon.com:55089718395203": {
     "available": true,
     "price": "32.90",
-    "product_title": "Topps | Value Box NBA Stadium Club Temp 2025/26"
+    "product_title": "Topps Value Box NBA Stadium Club Temp 2025/26"
   },
   "pokemillon.com:55089703911747": {
     "available": false,
@@ -435225,7 +435225,7 @@
     "product_title": "Funko POP! Lemon Irvine 2186"
   },
   "miceliongames.com:42219": {
-    "available": true,
+    "available": false,
     "price": 119.95,
     "product_title": "Riftbound: Gift of the Rift Bundle Inglés"
   },
@@ -437290,7 +437290,7 @@
     "product_title": "KPop Demon Hunters Collectible Cards Classic Edition Booster Display (20 Packs)"
   },
   "universetcg.com:56112992878933": {
-    "available": true,
+    "available": false,
     "price": "18.00",
     "product_title": "Kakawow Phantom The Lord of the Rings 25th Anniversary Hobby Pack"
   },
@@ -437430,7 +437430,7 @@
     "product_title": "Magic: The Gathering – Star Trek Play Booster Pack"
   },
   "universetcg.com:56112709927253": {
-    "available": true,
+    "available": false,
     "price": "159.90",
     "product_title": "Kakawow Phantom The Lord of the Rings 25th Anniversary Hobby Box (10 Packs)"
   },
@@ -439371,7 +439371,7 @@
   },
   "toyplanet.com:55127171006787": {
     "available": false,
-    "price": "29.99",
+    "price": "34.99",
     "product_title": "Mini Brands Pack the Suitcase S1 Maleta de Viaje ZURU"
   },
   "cardcosmos.de:56173112328535": {
@@ -440798,5 +440798,260 @@
     "available": true,
     "price": 65.0,
     "product_title": "2026-27 Topps FC Barcelona &#8211; Team Set"
+  },
+  "kamehousecards.com:55862742712658": {
+    "available": true,
+    "price": "199.95",
+    "product_title": "Mini Latas Pokémon Celebración 30° Aniversario"
+  },
+  "kamehousecards.com:55862742745426": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Mini Latas Pokémon Celebración 30° Aniversario"
+  },
+  "laescotillajuegos.com:59829372420431": {
+    "available": true,
+    "price": "54.95",
+    "product_title": "MKZ Games - Mochila de Transporte para Miniaturas - M"
+  },
+  "laescotillajuegos.com:59818823385423": {
+    "available": true,
+    "price": "69.95",
+    "product_title": "MKZ Games - Mochila de Transporte para Miniaturas - XL"
+  },
+  "laescotillajuegos.com:48257719533903": {
+    "available": true,
+    "price": "11.99",
+    "product_title": "Dragon Shield - Standard Sleeves - Classic Black (100 Sleeves)"
+  },
+  "sunnystore.es:57118375805314": {
+    "available": true,
+    "price": "25.90",
+    "product_title": "TOPPS FC BARCELONA COLLECTOR TIN 2026/27"
+  },
+  "sunnystore.es:57118365516162": {
+    "available": true,
+    "price": "24.90",
+    "product_title": "TOPPS FC REAL MADRID COLLECTOR TIN 2026/27"
+  },
+  "universetcg.com:56242315821397": {
+    "available": true,
+    "price": "24.90",
+    "product_title": "Palworld OFFICIAL CARD GAME EX01 Extra Series Upgrade Set Vol. 1"
+  },
+  "universetcg.com:56242315592021": {
+    "available": true,
+    "price": "49.90",
+    "product_title": "One Piece Card Game Illustration Box Vol.12 (IB-12)"
+  },
+  "universetcg.com:56242315362645": {
+    "available": true,
+    "price": "49.90",
+    "product_title": "One Piece Card Game Illustration Box Vol.11 (IB-11)"
+  },
+  "universetcg.com:56242315133269": {
+    "available": true,
+    "price": "54.90",
+    "product_title": "Cardfight!! Vanguard Stride Deckset -Ahsha- PREMIUM VGE-DZ-SS20P"
+  },
+  "universetcg.com:56242314707285": {
+    "available": true,
+    "price": "54.90",
+    "product_title": "Cardfight!! Vanguard Stride Deckset -Altmile- PREMIUM VGE-DZ-SS19P"
+  },
+  "universetcg.com:56242314150229": {
+    "available": true,
+    "price": "34.90",
+    "product_title": "Cardfight!! Vanguard Stride Deckset -Ahsha- VGE-DZ-SS20"
+  },
+  "universetcg.com:56242313691477": {
+    "available": true,
+    "price": "34.90",
+    "product_title": "Cardfight!! Vanguard Stride Deckset -Altmile- VGE-DZ-SS19"
+  },
+  "universetcg.com:56242313265493": {
+    "available": true,
+    "price": "39.90",
+    "product_title": "Weiß Schwarz BEYBLADE X Supply Set"
+  },
+  "universetcg.com:56242312905045": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Weiß Schwarz BEYBLADE X Trial Deck Display (4 Decks)"
+  },
+  "universetcg.com:56242312544597": {
+    "available": true,
+    "price": "6.00",
+    "product_title": "Weiß Schwarz BEYBLADE X Booster Pack"
+  },
+  "universetcg.com:56242312184149": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Weiß Schwarz BEYBLADE X Booster Display (10 Packs)"
+  },
+  "universetcg.com:56242311758165": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Weiß Schwarz Expelled from Paradise Trial Deck Display (4 Decks)"
+  },
+  "universetcg.com:56242311496021": {
+    "available": true,
+    "price": "6.00",
+    "product_title": "Weiß Schwarz Expelled from Paradise Booster Pack"
+  },
+  "universetcg.com:56242311037269": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Weiß Schwarz Expelled from Paradise Booster Display (10 Packs)"
+  },
+  "universetcg.com:56238717403477": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Rubber Playmat Vol. 24 Palworld OFFICIAL CARD GAME BS-RPM24B: Lullu – Glorious Bloom"
+  },
+  "universetcg.com:56238716944725": {
+    "available": true,
+    "price": "60.00",
+    "product_title": "Rubber Playmat Vol. 24 Palworld OFFICIAL CARD GAME BS-RPM24A: Swee – Tidying Up Together"
+  },
+  "universetcg.com:56238716485973": {
+    "available": true,
+    "price": "20.00",
+    "product_title": "Storage Box Vol. 3 Palworld OFFICIAL CARD GAME Design B: \"Lullu – Glorious Bloom\""
+  },
+  "universetcg.com:56238716223829": {
+    "available": true,
+    "price": "20.00",
+    "product_title": "Storage Box Vol. 3 Palworld OFFICIAL CARD GAME Design A: \"Swee – Tidying Up Together\""
+  },
+  "universetcg.com:56238715863381": {
+    "available": true,
+    "price": "20.00",
+    "product_title": "Card Sleeves Vol. 3 Palworld OFFICIAL CARD GAME - Lullu – Glorious Bloom"
+  },
+  "universetcg.com:56238715797845": {
+    "available": true,
+    "price": "20.00",
+    "product_title": "Card Sleeves Vol. 3 Palworld OFFICIAL CARD GAME - Swee – Tidying Up Together"
+  },
+  "universetcg.com:56237416677717": {
+    "available": false,
+    "price": "8.00",
+    "product_title": "Naruto Card Game ENTER: Naruto Uzumaki [NT-01] Booster Pack"
+  },
+  "universetcg.com:53808464167253": {
+    "available": false,
+    "price": "45.00",
+    "product_title": "Ultra Pro Elite Series Charizard 12-Pocket PRO-Binder - Scarlet & Violet Products"
+  },
+  "universetcg.com:55200821969237": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Charlotte Chiffon (OP17-105) - The World’s Strongest Warriors (Common) [OP17-105]"
+  },
+  "universetcg.com:55200821674325": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Charlotte Cracker (OP17-104) - The World’s Strongest Warriors (Uncommon) [OP17-104]"
+  },
+  "universetcg.com:55200821641557": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Charlotte Katakuri (OP17-103) - The World’s Strongest Warriors (Uncommon) [OP17-103]"
+  },
+  "universetcg.com:55200802603349": {
+    "available": true,
+    "price": "1.00",
+    "product_title": "Smoker & Tashigi (EB04-003) (V.1) - Adventure on Kami’s Island (Rare) [OP15-EB04-003]"
+  },
+  "universetcg.com:55200802570581": {
+    "available": true,
+    "price": "1.00",
+    "product_title": "Jewelry Bonney (EB04-002) (V.1) - Adventure on Kami’s Island (Rare) [OP15-EB04-002]"
+  },
+  "universetcg.com:55200802537813": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Will You Be My Servant? (EB03-060) (V.1) - Heroines Edition (Common) [EB03-060]"
+  },
+  "universetcg.com:55200802505045": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Belo Betty (EB03-056) (V.1) - Heroines Edition (Common) [EB03-056]"
+  },
+  "universetcg.com:55200802472277": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Nico Robin (EB03-054) (V.1) - Heroines Edition (Common) [EB03-054]"
+  },
+  "universetcg.com:55200701153621": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Monkey.D.Garp (OP06-055) - Wings of the Captain (Common) [OP06-055]"
+  },
+  "universetcg.com:55200701120853": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Borsalino (OP06-054) - Wings of the Captain (Uncommon) [OP06-054]"
+  },
+  "universetcg.com:55200701088085": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Jaguar.D.Saul (OP06-053) - Wings of the Captain (Common) [OP06-053]"
+  },
+  "universetcg.com:55200701022549": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Tokikake (OP06-052) - Wings of the Captain (Common) [OP06-052]"
+  },
+  "universetcg.com:55200700989781": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Sengoku (OP06-049) - Wings of the Captain (Common) [OP06-049]"
+  },
+  "universetcg.com:55200700727637": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Zeff (OP06-048) - Wings of the Captain (Common) [OP06-048]"
+  },
+  "universetcg.com:55200695222613": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Inazuma (OP05-003) - Awakening of the New Era (Uncommon) [OP05-003]"
+  },
+  "universetcg.com:55200695189845": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Diable Jambe Joue Shot (OP04-116) - Kingdoms of Intrigue (Uncommon) [OP04-116]"
+  },
+  "universetcg.com:55200695157077": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Gun Modoki (OP04-115) - Kingdoms of Intrigue (Common) [OP04-115]"
+  },
+  "universetcg.com:55200695124309": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Randolph (OP04-114) - Kingdoms of Intrigue (Common) [OP04-114]"
+  },
+  "universetcg.com:55200695091541": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Rabiyan (OP04-113) - Kingdoms of Intrigue (Common) [OP04-113]"
+  },
+  "universetcg.com:55200695026005": {
+    "available": true,
+    "price": "0.50",
+    "product_title": "Hera (OP04-111) - Kingdoms of Intrigue (Uncommon) [OP04-111]"
+  },
+  "universetcg.com:56238517748053": {
+    "available": true,
+    "price": "720.00",
+    "product_title": "Disney Lorcana TCG – Into the Inkdark Prerelease Kit"
+  },
+  "pokebank.es:63808": {
+    "available": true,
+    "price": 54.5,
+    "product_title": "<p style=\"color: red\"><u>Precio PRO: 4,50€</u></p>1 Blister &#8211; Spidops / Espathra &#8211; Escarlata y Purpura &#8211; ESPAÑOL"
   }
 }
