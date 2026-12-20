@@ -55470,7 +55470,7 @@
     "product_title": "PARTY NINE GATHERING FRIENDS"
   },
   "elbazartcg.com:59063519871324": {
-    "available": false,
+    "available": true,
     "price": "3.99",
     "product_title": "Sobre Naruto Mythos - Set 2 Shinobi Shinren First Edition(ENG)"
   },
@@ -60575,7 +60575,7 @@
     "product_title": "Pokemon - Perfect Order Booster Pack"
   },
   "mojocards.nl:53548025741645": {
-    "available": true,
+    "available": false,
     "price": "49.00",
     "product_title": "Pokémon TCG Gem Pack Vol.4-Booster Box [Simplified Chinese]"
   },
@@ -60621,7 +60621,7 @@
   },
   "mojocards.nl:52968316502349": {
     "available": true,
-    "price": "24.99",
+    "price": "19.99",
     "product_title": "Smiski Glow in The Dark Hipper - Blind Box"
   },
   "mojocards.nl:52919566696781": {
@@ -74966,7 +74966,7 @@
   },
   "pokemillon.com:54195946488131": {
     "available": true,
-    "price": "109.90",
+    "price": "89.90",
     "product_title": "Bundle Celebraciones 30 Aniversario | Celebrations 30th (6 Sobres)"
   },
   "pokemillon.com:54195948355907": {
@@ -185860,7 +185860,7 @@
     "product_title": "Pictureka"
   },
   "toyplanet.com:52349717217603": {
-    "available": true,
+    "available": false,
     "price": "9.99",
     "product_title": "Sharon Carter Marvel Legends Series Agent 13"
   },
@@ -357880,7 +357880,7 @@
     "product_title": "Spongebob Blind Box - Squidward"
   },
   "mojocards.nl:54945034371405": {
-    "available": true,
+    "available": false,
     "price": "35.00",
     "product_title": "One Piece - SAIKYO JUMP 2026 TOP STRONG PACK (Japans)"
   },
@@ -427025,7 +427025,7 @@
     "product_title": "Sobre 30th Anniversary Celebration - Chino"
   },
   "metamorphcenter.com:56658994594134": {
-    "available": true,
+    "available": false,
     "price": "4.95",
     "product_title": "Sobre Fusion World FB01 Awakened Pulse - Japonés"
   },
@@ -445505,7 +445505,7 @@
     "product_title": "Topps UCC Merlin 2025-26 - Breakers Delight Box"
   },
   "elbazartcg.com:58099837763932": {
-    "available": true,
+    "available": false,
     "price": "29.99",
     "product_title": "Colección Primer Compañero Serie 1(ESP)"
   },
@@ -445638,5 +445638,45 @@
     "available": true,
     "price": "23.90",
     "product_title": "Jersey Fusion Blast Pack - All Sports Edition"
+  },
+  "mojocards.nl:68513435648333": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Pokémon TCG – Mega Lucario Z ex Premium Collection (Engels)"
+  },
+  "mojocards.nl:68513435287885": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Pokémon TCG – Flowing Fists Elite Trainer Box (Engels)"
+  },
+  "mojocards.nl:68513433911629": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Pokémon TCG – Flowing Fists 3-Pack Blister (Engels)"
+  },
+  "mojocards.nl:68513433715021": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Pokémon TCG – Flowing Fists Sleeved Booster Pack (Engels)"
+  },
+  "mojocards.nl:68513432961357": {
+    "available": false,
+    "price": "0.00",
+    "product_title": "Pokémon TCG – Flowing Fists Booster Pack (Engels)"
+  },
+  "bimbacards.com:64660": {
+    "available": true,
+    "price": 18.9,
+    "product_title": "Puños Fluidos Blíster 3 sobres Español"
+  },
+  "bimbacards.com:64659": {
+    "available": true,
+    "price": 36.9,
+    "product_title": "Puños Fluidos Booster Bundle 6 sobres Español"
+  },
+  "bimbacards.com:64656": {
+    "available": true,
+    "price": 80.99,
+    "product_title": "Puños Fluidos Booster Box 18 sobres Español"
   }
 }
